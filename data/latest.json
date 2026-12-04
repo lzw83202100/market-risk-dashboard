@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T21:05:18Z",
-  "market_date": "2026-12-03",
+  "updated_at": "2026-12-04T10:44:55Z",
+  "market_date": "2026-12-04",
   "score": {
     "hits": 2,
     "total": 21,
@@ -27,8 +27,8 @@
         {
           "id": "spy_200d_dev",
           "name": "SPY 200日均线乖离率",
-          "current": 0.97,
-          "current_display": "+0.97%",
+          "current": 0.96,
+          "current_display": "+0.96%",
           "threshold": "> +20%",
           "hit": false,
           "status": "normal",
@@ -74,8 +74,8 @@
         {
           "id": "cnn_fear_greed",
           "name": "CNN恐慌贪婪指数",
-          "current": 46.9,
-          "current_display": "46.9",
+          "current": 47.1,
+          "current_display": "47.1",
           "threshold": "> 80",
           "hit": false,
           "status": "normal",
@@ -94,8 +94,8 @@
         {
           "id": "vix",
           "name": "VIX波动率",
-          "current": 18.64,
-          "current_display": "18.64",
+          "current": 20.56,
+          "current_display": "20.56",
           "threshold": "< 11",
           "hit": false,
           "status": "normal",
@@ -131,8 +131,8 @@
         {
           "id": "pct_above_200d",
           "name": "200日均线以上股票占比",
-          "current": 63.0,
-          "current_display": "63.0%",
+          "current": 62.9,
+          "current_display": "62.9%",
           "threshold": "< 60%",
           "hit": false,
           "status": "normal",
@@ -208,8 +208,8 @@
         {
           "id": "etf_volume_momentum",
           "name": "ETF成交额动量(1周/4周)",
-          "current": -32.0,
-          "current_display": "-32.0%",
+          "current": -31.1,
+          "current_display": "-31.1%",
           "threshold": "> +30%",
           "hit": false,
           "status": "normal",
@@ -238,8 +238,8 @@
         {
           "id": "vix_term_structure",
           "name": "投机者情绪(VIX9D/VIX)",
-          "current": 0.977,
-          "current_display": "0.977",
+          "current": 0.975,
+          "current_display": "0.975",
           "threshold": "< 0.85",
           "hit": false,
           "status": "normal",
@@ -255,8 +255,8 @@
         {
           "id": "buffett_indicator",
           "name": "巴菲特指标(全球化调整)",
-          "current": 223.8,
-          "current_display": "223.8%",
+          "current": 224.1,
+          "current_display": "224.1%",
           "threshold": "> 180%",
           "hit": true,
           "status": "hit",
@@ -275,8 +275,8 @@
         {
           "id": "ndx_forward_pe",
           "name": "纳斯达克100追踪PE",
-          "current": 27.7,
-          "current_display": "27.7x",
+          "current": 25.2,
+          "current_display": "25.2x",
           "threshold": "> 38x",
           "hit": false,
           "status": "normal",
@@ -312,8 +312,8 @@
         {
           "id": "yield_curve_10y2y",
           "name": "美债收益率曲线(10Y-2Y)",
-          "current": 0.21,
-          "current_display": "+0.21%",
+          "current": 0.22,
+          "current_display": "+0.22%",
           "threshold": "> +0.50%",
           "hit": false,
           "status": "normal",
