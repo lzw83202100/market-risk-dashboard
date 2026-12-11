@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10T09:51:56Z",
-  "market_date": "2026-12-10",
+  "updated_at": "2026-12-11T11:01:43Z",
+  "market_date": "2026-12-11",
   "score": {
-    "hits": 3,
-    "total": 19,
+    "hits": 2,
+    "total": 21,
     "total_all": 32,
-    "pct": 15.8,
-    "level": "轻度预警(15.8%)"
+    "pct": 9.5,
+    "level": "低风险(9.5%) 安全区"
   },
   "categories": [
     {
@@ -17,8 +17,8 @@
         {
           "id": "qqq_2y_ma",
           "name": "QQQ 2年均线乘数",
-          "current": 1.081,
-          "current_display": "1.081x",
+          "current": 1.046,
+          "current_display": "1.046x",
           "threshold": "> 1.45x",
           "hit": false,
           "status": "normal",
@@ -27,8 +27,8 @@
         {
           "id": "spy_200d_dev",
           "name": "SPY 200日均线乖离率",
-          "current": -1.13,
-          "current_display": "-1.13%",
+          "current": -4.04,
+          "current_display": "-4.04%",
           "threshold": "> +20%",
           "hit": false,
           "status": "normal",
@@ -37,8 +37,8 @@
         {
           "id": "spy_monthly_rsi",
           "name": "月线RSI(SPY)",
-          "current": 64.1,
-          "current_display": "64.1",
+          "current": 58.7,
+          "current_display": "58.7",
           "threshold": "> 80",
           "hit": false,
           "status": "normal",
@@ -47,11 +47,11 @@
         {
           "id": "rainbow_valuation",
           "name": "美股彩虹图估值热图",
-          "current": 40.7,
-          "current_display": "+40.7%",
+          "current": 36.5,
+          "current_display": "+36.5%",
           "threshold": "> +40%",
-          "hit": true,
-          "status": "hit",
+          "hit": false,
+          "status": "normal",
           "error": null
         },
         {
@@ -74,8 +74,8 @@
         {
           "id": "cnn_fear_greed",
           "name": "CNN恐慌贪婪指数",
-          "current": 28.8,
-          "current_display": "28.8",
+          "current": 24.1,
+          "current_display": "24.1",
           "threshold": "> 80",
           "hit": false,
           "status": "normal",
@@ -94,12 +94,12 @@
         {
           "id": "vix",
           "name": "VIX波动率",
-          "current": null,
-          "current_display": "N/A",
+          "current": 26.04,
+          "current_display": "26.04",
           "threshold": "< 11",
           "hit": false,
-          "status": "error",
-          "error": "single positional indexer is out-of-bounds"
+          "status": "normal",
+          "error": null
         },
         {
           "id": "aaii_bull",
@@ -131,8 +131,8 @@
         {
           "id": "pct_above_200d",
           "name": "200日均线以上股票占比",
-          "current": 58.6,
-          "current_display": "58.6%",
+          "current": 53.2,
+          "current_display": "53.2%",
           "threshold": "< 60%",
           "hit": true,
           "status": "hit",
@@ -181,8 +181,8 @@
         {
           "id": "pct_above_50d",
           "name": "50日均线以上股票占比",
-          "current": 58.6,
-          "current_display": "58.6%",
+          "current": 42.6,
+          "current_display": "42.6%",
           "threshold": "> 80%",
           "hit": false,
           "status": "normal",
@@ -208,8 +208,8 @@
         {
           "id": "etf_volume_momentum",
           "name": "ETF成交额动量(1周/4周)",
-          "current": -26.4,
-          "current_display": "-26.4%",
+          "current": -17.8,
+          "current_display": "-17.8%",
           "threshold": "> +30%",
           "hit": false,
           "status": "normal",
@@ -228,8 +228,8 @@
         {
           "id": "spy_rsp_divergence",
           "name": "SPY vs RSP等权重背离",
-          "current": -6.9,
-          "current_display": "-6.9%",
+          "current": -7.4,
+          "current_display": "-7.4%",
           "threshold": "> 15%",
           "hit": false,
           "status": "normal",
@@ -238,12 +238,12 @@
         {
           "id": "vix_term_structure",
           "name": "投机者情绪(VIX9D/VIX)",
-          "current": null,
-          "current_display": "N/A",
+          "current": 1.08,
+          "current_display": "1.08",
           "threshold": "< 0.85",
           "hit": false,
-          "status": "error",
-          "error": "No overlapping dates"
+          "status": "normal",
+          "error": null
         }
       ]
     },
@@ -255,8 +255,8 @@
         {
           "id": "buffett_indicator",
           "name": "巴菲特指标(全球化调整)",
-          "current": 219.7,
-          "current_display": "219.7%",
+          "current": 213.3,
+          "current_display": "213.3%",
           "threshold": "> 180%",
           "hit": true,
           "status": "hit",
@@ -275,8 +275,8 @@
         {
           "id": "ndx_forward_pe",
           "name": "纳斯达克100追踪PE",
-          "current": 24.6,
-          "current_display": "24.6x",
+          "current": 23.8,
+          "current_display": "23.8x",
           "threshold": "> 38x",
           "hit": false,
           "status": "normal",
@@ -312,8 +312,8 @@
         {
           "id": "yield_curve_10y2y",
           "name": "美债收益率曲线(10Y-2Y)",
-          "current": 0.14,
-          "current_display": "+0.14%",
+          "current": 0.15,
+          "current_display": "+0.15%",
           "threshold": "> +0.50%",
           "hit": false,
           "status": "normal",
@@ -342,8 +342,8 @@
         {
           "id": "wei",
           "name": "Weekly Economic Index",
-          "current": 3.75,
-          "current_display": "3.75",
+          "current": 3.13,
+          "current_display": "3.13",
           "threshold": "< 0",
           "hit": false,
           "status": "normal",
@@ -352,8 +352,8 @@
         {
           "id": "hy_oas",
           "name": "高收益信用利差(HY OAS)",
-          "current": 360.0,
-          "current_display": "360bps",
+          "current": 365.0,
+          "current_display": "365bps",
           "threshold": "> 400bps",
           "hit": false,
           "status": "normal",
