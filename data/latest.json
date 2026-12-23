@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T02:48:29Z",
-  "market_date": "2026-12-22",
+  "updated_at": "2026-12-23T01:33:38Z",
+  "market_date": "2026-12-23",
   "score": {
     "hits": 3,
     "total": 21,
@@ -74,8 +74,8 @@
         {
           "id": "cnn_fear_greed",
           "name": "CNN恐慌贪婪指数",
-          "current": 40.1,
-          "current_display": "40.1",
+          "current": 44.1,
+          "current_display": "44.1",
           "threshold": "> 80",
           "hit": false,
           "status": "normal",
@@ -94,8 +94,8 @@
         {
           "id": "vix",
           "name": "VIX波动率",
-          "current": 17.0,
-          "current_display": "17.0",
+          "current": 17.35,
+          "current_display": "17.35",
           "threshold": "< 11",
           "hit": false,
           "status": "normal",
@@ -238,8 +238,8 @@
         {
           "id": "vix_term_structure",
           "name": "投机者情绪(VIX9D/VIX)",
-          "current": 0.872,
-          "current_display": "0.872",
+          "current": 0.865,
+          "current_display": "0.865",
           "threshold": "< 0.85",
           "hit": false,
           "status": "normal",
@@ -275,8 +275,8 @@
         {
           "id": "ndx_forward_pe",
           "name": "纳斯达克100追踪PE",
-          "current": 25.5,
-          "current_display": "25.5x",
+          "current": 25.1,
+          "current_display": "25.1x",
           "threshold": "> 38x",
           "hit": false,
           "status": "normal",
@@ -312,8 +312,8 @@
         {
           "id": "yield_curve_10y2y",
           "name": "美债收益率曲线(10Y-2Y)",
-          "current": 0.16,
-          "current_display": "+0.16%",
+          "current": 0.17,
+          "current_display": "+0.17%",
           "threshold": "> +0.50%",
           "hit": false,
           "status": "normal",
@@ -352,8 +352,8 @@
         {
           "id": "hy_oas",
           "name": "高收益信用利差(HY OAS)",
-          "current": 365.0,
-          "current_display": "365bps",
+          "current": 357.0,
+          "current_display": "357bps",
           "threshold": "> 400bps",
           "hit": false,
           "status": "normal",
